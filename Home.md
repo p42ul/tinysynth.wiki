@@ -1,6 +1,6 @@
 Tinysynth started as a project for a [class on music and audio](https://www.music.mcgill.ca/~gary/307/index.html) at McGill University, winter 2022.
 
-I chose the ESP32 because the chip was being used for numerous projects in my lab, [IDMIL](http://idmil.org), including the [t-Stick](https://github.com/idmil/t-stick). From there, I knew that I wanted to create a synthesizer that took advantage of the ESP32's wireless capabilities, either via WiFi or Bluetooth.
+I chose the [TinyPico](https://www.tinypico.com/), which is an ESP32-based microprocessor, because the chip was being used for numerous projects in my lab, [IDMIL](http://idmil.org), including the [t-Stick](https://github.com/idmil/t-stick). From there, I knew that I wanted to create a synthesizer that took advantage of the ESP32's wireless capabilities, either via WiFi or Bluetooth.
 
 I originally wrote tinysynth in [Micropython](https://micropython.org/), but I found that the audio synthesis algorithms I had implemented ran too slowly to deliver the requisite throughput at a sample rate of 16KHz.
 
