@@ -1,6 +1,6 @@
 Tinysynth started as a project for a [class on music and audio](https://www.music.mcgill.ca/~gary/307/index.html) at McGill University, winter 2022.
 
-I chose the ESP32 because the chip was being used for numerous projects in my lab, [IDMIL](http://idmil.org), including the (t-Stick)[https://github.com/idmil/t-stick]. From there, I knew that I wanted to create a synthesizer that took advantage of the ESP32's wireless capabilities, either via WiFi or Bluetooth.
+I chose the ESP32 because the chip was being used for numerous projects in my lab, [IDMIL](http://idmil.org), including the [t-Stick](https://github.com/idmil/t-stick). From there, I knew that I wanted to create a synthesizer that took advantage of the ESP32's wireless capabilities, either via WiFi or Bluetooth.
 
 I originally wrote tinysynth in [Micropython](https://micropython.org/), but I found that the audio synthesis algorithms I had implemented ran too slowly to deliver the requisite throughput at a sample rate of 16KHz.
 
@@ -16,7 +16,7 @@ Using the provided wiring guide, I connected the ESP32 and the UDA1334A on a bre
 
 ![the tinysynth on a breadboard](https://github.com/p42ul/tinysynth/raw/main/images/board.jpg)
 
-The code is written in C++. I also chose to use [PlatformIO](https://platformio.org/) for code and dependency management. I had been doing some coding in PlatformIO for the (t-Stick)[https://github.com/idmil/t-stick] project, which recently switched from Arduino to PlatformIO. I find that it greatly simplifies the process of managing Arduino library dependencies, though you might have different needs depending on your project.
+The code is written in C++. I also chose to use [PlatformIO](https://platformio.org/) for code and dependency management. I had been doing some coding in PlatformIO for the [t-Stick](https://github.com/idmil/t-stick) project, which recently switched from Arduino to PlatformIO. I find that it greatly simplifies the process of managing Arduino library dependencies, though you might have different needs depending on your project.
 
 I'm currently using pins 25, 33, and 32 for the "word select" "serial data" and "clock" respectively (these are all standard I2S outputs). The relevant code is here:
 ```
